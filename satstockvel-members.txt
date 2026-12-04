@@ -1,0 +1,8 @@
+let members = [
+  {id:1,name:"Matsatsa France Mohapi",monthly:500,paid:[1,2,3],paidOut:false},
+  {id:2,name:"Tefo Radebe",monthly:500,paid:[1,2],paidOut:false},
+  {id:3,name:"Lebohang Letsela",monthly:500,paid:[1,2,3],paidOut:true},
+  {id:4,name:"Napo Mokoena",monthly:500,paid:[1],paidOut:false},
+  {id:5,name:"Lehlohonolo Mbebe",monthly:500,paid:[1,2,3],paidOut:false},
+  {id:6,name:"Qiniso Mtshali",monthly:500,paid:[1,2],paidOut:false},
+];
